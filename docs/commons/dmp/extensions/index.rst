@@ -1,13 +1,13 @@
 .. _dmp-extensions:
 
 maDMP Extensions
-==============
+================
 
 .. page-authors::
     Tomasz Miksa
     Maria Grazia Santangelo
     Jozefina Sadowska
-    
+
 
 Extensions
 -----------
