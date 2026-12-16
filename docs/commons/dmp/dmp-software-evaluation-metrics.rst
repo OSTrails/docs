@@ -5,7 +5,7 @@ Software Evaluation Metrics
     Maria Grazia Santangelo
     Jozefina Sadowska
 
-The following catalogue lists the Evaluation Metrics of maDMP according to the `Software Extension for maDMPs <https://docs.ostrails.eu/en/next/commons/dmp/extensions/software-extension.html>`__. The completeness metrics may require the declaration of metadata fields that are optional in the Software Extension (cardinality 0..1 or 0..\*). A FAIL result indicates that the metadata completeness criterion is not met; it does not necessarily indicate a violation of the maDMP schema.
+The following catalogue lists the Evaluation Metrics of maDMP according to the :doc:`Software Extension for maDMPs <extensions/software-extension>`. The completeness metrics may require the declaration of metadata fields that are optional in the Software Extension (cardinality 0..1 or 0..\*). A FAIL result indicates that the metadata completeness criterion is not met; it does not necessarily indicate a violation of the maDMP schema.
 
 
 .. list-table::
