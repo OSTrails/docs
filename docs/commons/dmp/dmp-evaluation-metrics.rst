@@ -11305,7 +11305,8 @@ JSON-LD
       }
 
 DMP Software Evaluation Metrics
------------
+-------------------------------
+
 The following catalogue lists the Evaluation Metrics of maDMP according to :doc:`Software Extension for maDMPs <extensions/software-extension>`.
  
 
