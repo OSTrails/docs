@@ -561,6 +561,7 @@ Metric S5: Software code repository is declared in the maDMP
 :Metric ID: software.repository.co.1
 :Persistent URI: https://w3id.org/dmp/evaluation/metric/software.repository.co.1
 :Dimension: Completeness
+:See also: :ref:`Version Control Practices for Software <store.comp.3>`
 
 Title
 ^^^^^
@@ -817,6 +818,7 @@ Metric S7: Software author is declared in the maDMP
 :Metric ID: software.author.co.1
 :Persistent URI: https://w3id.org/dmp/evaluation/metric/software.author.co.1
 :Dimension: Completeness
+:See also: :ref:`Software Dataset Author Declared <soft.auth.co.3>`
 
 Title
 ^^^^^
@@ -857,6 +859,7 @@ Tests
 ^^^^^
 
 - :ref:`Test S7: Check software author is declared <software-test-7>`
+- See also: :ref:`Test 62: Check contributor for author role when dataset type is software <dmp-test-62>`
 
 JSON-LD
 ^^^^^^^
@@ -1201,6 +1204,8 @@ Metric S10: Software license is declared in the maDMP
 :Metric ID: software.license.co.1
 :Persistent URI: https://w3id.org/dmp/evaluation/metric/software.license.co.1
 :Dimension: Completeness
+:See also: :ref:`Software Dataset Has a Standardised Machine-Readable License <soft.lice.comp.1>`
+
 
 Title
 ^^^^^
@@ -1241,6 +1246,7 @@ Tests
 ^^^^^
 
 - :ref:`Test S10: Check software license is declared and recognised <software-test-10>`
+- See also :ref:`Test 59: Check license_ref against SPDX for software datasets <dmp-test-59>`
 
 JSON-LD
 ^^^^^^^
