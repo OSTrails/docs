@@ -337,3 +337,10 @@ Distribution is optional. In the most basic setup, a software Dataset can be des
 Because DCS already supports the relationship between a Dataset and its Distributions, the proposed software extension does not prohibit the use of Distributions. They provide additional information when a concrete release or materialization of the software is available.
 
 This follows the general DCAT logic: Dataset-level properties describe the software in general and are mostly independent of a particular implementation or release, whereas Distribution-level properties describe specific files or releases. The same release can therefore be represented by separate Distributions when it is made available through different services, such as GitHub and Zenodo.
+
+
+Software metrics and tests
+--------------------------
+
+A set of software evaluation metrics has been defined in accordance with the Software Extension for maDMPs, along with corresponding tests to assess these metrics. The metrics and tests are documented in the :doc:`Software Evaluation Metrics <../dmp-software-evaluation-metrics>` and :doc:`Software Catalogue of Tests <../dmp-software-catalogue-of-tests>` pages, respectively. These contributions provide a structured approach to assessing the completeness of software-related information in maDMPs.
+
