@@ -11058,3 +11058,17 @@ JSON-LD
         }
       }
 
+
+DMP Software Catalogue of Tests
+-------------------------------
+
+The following catalogue lists the 11 Software Tests implementing the metrics described in :doc:`Software Evaluation Metrics <dmp-software-evaluation-metrics>`.
+ 
+
+.. toctree::
+    :maxdepth: 1
+    :titlesonly:
+
+    DMP Software Catalogue of Tests <dmp-software-catalogue-of-tests>
+
+
